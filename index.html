@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Örnek Esnaf Market | Yöresel Ürünler</title>
+  <meta name="description" content="Doğal bal, kuruyemiş, baharat ve yöresel ürünler. WhatsApp ile hızlı sipariş, kapıda ödeme.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="duyuru" aria-label="Duyurular">
+  <div class="kayan">
+    <div class="grup">
+      <span>🚚 Aynı gün teslimat</span><span>💵 Kapıda ödeme</span><span>🌿 Günlük taze ürünler</span><span>📞 Sipariş hattı: 0555 123 45 67</span>
+      <span>🚚 Aynı gün teslimat</span><span>💵 Kapıda ödeme</span><span>🌿 Günlük taze ürünler</span><span>📞 Sipariş hattı: 0555 123 45 67</span>
+    </div>
+    <div class="grup" aria-hidden="true">
+      <span>🚚 Aynı gün teslimat</span><span>💵 Kapıda ödeme</span><span>🌿 Günlük taze ürünler</span><span>📞 Sipariş hattı: 0555 123 45 67</span>
+      <span>🚚 Aynı gün teslimat</span><span>💵 Kapıda ödeme</span><span>🌿 Günlük taze ürünler</span><span>📞 Sipariş hattı: 0555 123 45 67</span>
+    </div>
+  </div>
+</div>
+
+<header class="header">
+  <a href="#" class="logo">🍯 Örnek Esnaf Market</a>
+  <nav>
+    <a href="#urunler">Ürünler</a>
+    <a href="#iletisim">İletişim</a>
+    <button id="sepetAc" class="sepet-btn" aria-label="Sepeti aç">🛒 <span id="sepetSayi">0</span></button>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="yuzenler" id="yuzenler" aria-hidden="true"></div>
+  <div class="hero-ic">
+    <span class="etiket">Taze • Doğal • Güvenilir</span>
+    <h1>Mahallenizin market keyfi, <em>kapınıza kadar</em></h1>
+    <p>Kuruyemişten süt ürünlerine, sebze-meyveden yöresel lezzetlere kadar her şey tek yerde. Sepeti doldurun, siparişi WhatsApp'tan gönderin.</p>
+    <div class="hero-butonlar">
+      <a href="#urunler" class="btn btn-ac">Alışverişe Başla</a>
+      <a href="#iletisim" class="btn btn-cerceve">Bize Ulaşın</a>
+    </div>
+  </div>
+</section>
+
+<section class="avantajlar">
+  <div><span>🚚</span><strong>Hızlı Teslimat</strong><small>Aynı gün kapınızda</small></div>
+  <div><span>💵</span><strong>Kapıda Ödeme</strong><small>Nakit veya kart</small></div>
+  <div><span>🌿</span><strong>Taze Ürün</strong><small>Günlük tedarik</small></div>
+</section>
+
+<main>
+  <section id="urunler" class="bolum">
+    <h2>Kategoriler</h2>
+    <div id="kategoriler" class="kategoriler"></div>
+    <div class="arac-cubugu">
+      <input id="arama" type="search" placeholder="🔍 Ürün ara (örn. peynir, badem)" aria-label="Ürün ara">
+      <select id="siralama" aria-label="Sırala">
+        <option value="varsayilan">Sıralama: Varsayılan</option>
+        <option value="artan">Fiyat: Düşükten yükseğe</option>
+        <option value="azalan">Fiyat: Yüksekten düşüğe</option>
+        <option value="ad">İsme göre (A-Z)</option>
+      </select>
+    </div>
+    <h2 id="kategoriBaslik" class="kategori-baslik">Tüm Ürünler</h2>
+    <div id="urunListesi" class="urunler"></div>
+  </section>
+
+  <section id="nasil" class="bolum">
+    <h2>Nasıl Sipariş Verilir?</h2>
+    <div class="adimlar">
+      <div class="adim reveal"><b class="no">1</b><span class="ikon">🛒</span><h3>Ürünleri seçin</h3><p>Kategorilerden gezin, beğendiklerinizi sepete ekleyin.</p></div>
+      <div class="adim reveal"><b class="no">2</b><span class="ikon">📝</span><h3>Bilgilerinizi yazın</h3><p>Sepette adınızı ve teslimat adresinizi girin.</p></div>
+      <div class="adim reveal"><b class="no">3</b><span class="ikon">💬</span><h3>WhatsApp'tan gönderin</h3><p>Siparişiniz bize iletilir, size dönüş yaparız.</p></div>
+    </div>
+  </section>
+
+  <!-- Gerçek müşteri yorumları: script.js içindeki "yorumlar" listesine eklenince görünür -->
+  <section id="yorumlar" class="bolum" hidden>
+    <h2>Müşteri Yorumları</h2>
+    <div id="yorumListesi" class="yorumlar"></div>
+  </section>
+
+  <section id="iletisim" class="bolum">
+    <h2>Bize Ulaşın</h2>
+    <div class="iletisim">
+      <div>
+        <p><strong>Adres:</strong> Örnek Mah. Çarşı Cad. No:12</p>
+        <p><strong>Çalışma saatleri:</strong><br>Pzt-Cmt 09:00 - 19:00<br>Pazar kapalı</p>
+        <p><strong>Telefon:</strong> <a href="tel:+905551234567">0555 123 45 67</a></p>
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Taksim+Meydani+Istanbul" target="_blank" rel="noopener">📍 Yol Tarifi Al</a>
+      </div>
+      <!-- Kendi işletmenizin Google Haritalar > Paylaş > Haritayı yerleştir kodunu buraya yapıştırın -->
+      <iframe title="Dükkan konumu" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Taksim+Meydani+Istanbul&output=embed"></iframe>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-ic">
+    <div><strong>🍯 Örnek Esnaf Market</strong><span>Yöresel ve doğal ürünler, kapınıza kadar.</span></div>
+    <div><strong>Hızlı Bağlantılar</strong><a href="#urunler">Ürünler</a><a href="#nasil">Nasıl Sipariş Verilir?</a><a href="#iletisim">İletişim</a></div>
+    <div><strong>Bilgi</strong><a href="mesafeli-satis.html">Mesafeli Satış Sözleşmesi</a><a href="iade.html">İade ve İptal Koşulları</a><a href="kvkk.html">KVKK Aydınlatma Metni</a><a href="#" id="cerezAyar">Çerez Tercihleri</a><a href="tel:+905551234567">0555 123 45 67</a><span>Pzt-Cmt 09:00 - 19:00</span></div>
+  </div>
+  <p class="telif">© 2026 Örnek Esnaf Market</p>
+</footer>
+
+<!-- Sepet paneli -->
+<aside id="sepetPanel" class="panel" aria-hidden="true">
+  <div class="panel-ust">
+    <h3>Sepetim</h3>
+    <button id="sepetTemizle" class="temizle">Sepeti temizle</button>
+    <button id="sepetKapat" aria-label="Kapat">✕</button>
+  </div>
+  <div id="sepetIcerik"></div>
+  <div class="panel-alt">
+    <div class="ozet">
+      <div><span>Ara toplam</span><span id="araToplam">0 ₺</span></div>
+      <div><span>Teslimat</span><span id="kargoTutar">—</span></div>
+      <div class="genel"><span>Toplam</span><span id="sepetToplam">0 ₺</span></div>
+    </div>
+    <p id="sepetUyari" class="uyari" hidden></p>
+
+    <input id="adSoyad" type="text" placeholder="Adınız Soyadınız" autocomplete="name">
+    <input id="telefon" type="tel" placeholder="Telefon (05xx xxx xx xx)" autocomplete="tel">
+    <select id="bolge" aria-label="Teslimat bölgesi"></select>
+    <textarea id="adres" rows="2" placeholder="Teslimat adresi" autocomplete="street-address"></textarea>
+    <select id="odeme" aria-label="Ödeme yöntemi"></select>
+    <div id="havaleBilgi" class="havale" hidden></div>
+    <textarea id="siparisNotu" rows="1" placeholder="Sipariş notu (isteğe bağlı)"></textarea>
+
+    <label class="onay">
+      <input type="checkbox" id="sozlesmeOnay">
+      <span><a href="mesafeli-satis.html" target="_blank" rel="noopener">Mesafeli Satış Sözleşmesi</a> ve <a href="iade.html" target="_blank" rel="noopener">İade Koşulları</a>'nı okudum, kabul ediyorum.</span>
+    </label>
+
+    <button id="siparisGonder" class="btn btn-wa">WhatsApp ile Sipariş Ver</button>
+    <small>Siparişiniz WhatsApp mesajı olarak bize iletilir; mesajı göndermeyi unutmayın. Sipariş, tarafımızca onaylandığında kesinleşir.</small>
+  </div>
+</aside>
+
+<!-- Sabit alt buton çubuğu -->
+<div class="alt-cubuk">
+  <a href="tel:+905551234567" class="ara">📞 Ara</a>
+  <a href="https://wa.me/905551234567?text=Merhaba%2C%20bilgi%20almak%20istiyorum" class="wa" target="_blank" rel="noopener">💬 WhatsApp</a>
+</div>
+
+<!-- Çerez bildirimi -->
+<div id="cerez" class="cerez" hidden>
+  <p>Sepetinizi hatırlamak için zorunlu kayıtlar kullanırız. Ziyaret istatistikleri için isteğe bağlı analiz çerezlerini kabul edebilir veya reddedebilirsiniz. Ayrıntılar: <a href="kvkk.html">KVKK metni</a>.</p>
+  <div class="cerez-butonlar">
+    <button id="cerezRed" class="btn btn-ikincil">Reddet</button>
+    <button id="cerezKabul" class="btn">Kabul Et</button>
+  </div>
+</div>
+
+<!-- Ürün detay penceresi -->
+<div id="urunModal" class="modal" hidden>
+  <div class="modal-kutu" role="dialog" aria-modal="true" aria-labelledby="modalBaslik">
+    <button class="modal-kapat" id="modalKapat" aria-label="Kapat">✕</button>
+    <div id="modalIcerik"></div>
+  </div>
+</div>
+
+<!-- Kısa bildirim -->
+<div id="bildirim" class="bildirim" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
