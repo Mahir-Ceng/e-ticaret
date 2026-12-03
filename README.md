@@ -65,6 +65,7 @@ cd Esnaf-Market
 Ardından `index.html` dosyasını herhangi bir web tarayıcısında açarak projeyi görüntüleyebilirsiniz.
 
 Herhangi bir paket kurulumu gerektirmez.
+![esnaf-site](images/site-ss.png)
 
 ## 🛒 Sipariş Sistemi
 
