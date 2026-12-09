@@ -26,8 +26,8 @@ Proje, modern ve kullanıcı dostu bir arayüz sunmayı hedeflemektedir.
 
 ## 🛠️ Kullanılan Teknolojiler
 
-- **HTML5:** Web sayfasının yapısını oluşturmak için.
-- **CSS3:** Tasarım ve görsel düzenlemeler için.
+- **HTML:** Web sayfasının yapısını oluşturmak için.
+- **CSS:** Tasarım ve görsel düzenlemeler için.
 - **JavaScript:** Ürün, kategori, arama ve sepet etkileşimleri için.
 
 ## 📁 Proje Dosya Yapısı
